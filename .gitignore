@@ -52,3 +52,5 @@ x86/
 /example_data/o.json
 /buildxcode
 /build/
+config.bat
+node_modules
