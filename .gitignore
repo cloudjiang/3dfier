@@ -43,7 +43,6 @@ vs_build/.vs
 *.lib
 
 # Visual studio code files
-/.vscode/
 
 # Folders
 x64
@@ -59,3 +58,5 @@ _site
 /ressources/convert-to-simulation/bin/
 /example_data/o.json
 /buildxcode
+config.bat
+node_modules
